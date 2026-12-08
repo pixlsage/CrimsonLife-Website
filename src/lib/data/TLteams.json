@@ -1,7 +1,8 @@
 [
     {
         "teamName": "Skylanders",
-        "players": ["ben", "card"]
+        "players": ["ben", "card", "aquorn"],
+        "notes": "Aquorn as an honorary member from Session 4 onwards"
     },
     {
         "teamName": "Grase Kingdom",
@@ -29,7 +30,7 @@
         "notes": "Misty from Session 3 onwards"
     },
     {
-        "teamName": "Unnamed Team [S3]",
+        "teamName": "Cursed Girls [S3]",
         "players": ["aquorn", "scarlett", "suga"]
     },
     {

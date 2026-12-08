@@ -10,7 +10,7 @@
     {
         "name": "ben",
         "username": "FeebleBrush162",
-        "lives": 2,
+        "lives": 1,
         "placement": "Alive",
         "seasons": "S1",
         "seasonCheck": ["CTL"]
@@ -34,7 +34,7 @@
     {
         "name": "rei",
         "username": "Sherbiscute",
-        "lives": 3,
+        "lives": 2,
         "placement": "Alive",
         "seasons": "S1",
         "seasonCheck": ["CTL"]
@@ -82,7 +82,7 @@
     {
         "name": "sam",
         "username": "SamStrange7",
-        "lives": 3,
+        "lives": 2,
         "placement": "Alive",
         "seasons": "S1",
         "seasonCheck": ["CTL"]
@@ -114,7 +114,7 @@
     {
         "name": "pooch",
         "username": "PoochtheDog101",
-        "lives": 2,
+        "lives": 1,
         "placement": "Alive",
         "seasons": "S1",
         "seasonCheck": ["CTL"]
@@ -138,7 +138,7 @@
     {
         "name": "yuso",
         "username": "SweetyYuso",
-        "lives": 3,
+        "lives": 2,
         "placement": "Alive",
         "seasons": "S1",
         "seasonCheck": ["CTL"]

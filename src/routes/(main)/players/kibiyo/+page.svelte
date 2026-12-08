@@ -2,12 +2,21 @@
     import playerData from '$lib/data/players.json';
     const player = playerData.find(p => p.name === "kibiyo")
     import PlayerRef from '$lib/components/playerRef.svelte';
+
+    const skins = [
+      {
+        name: "Default",
+        file: "kibiyo",
+      }
+    ]
+
+    let selectedSkin = $state(skins[0]);
 </script>
 
 <div class="player-profile">
 
   <a href="https://namemc.com/skin/928d97983beec265">
-  <img src="/players/{player.name}.png" alt="{player.name}" class="profile-img" />
+  <img src="/players/{player.name}/{player.name}.png" alt="{player.name}" class="profile-img" />
   </a>
 
   <div class="profile-info">
@@ -21,6 +30,25 @@
 </div>
 <br>
 <br>
+<h2 class="montserrat player-text-subtitle" style="text-align: center; margin-bottom: 0.5rem;">Skins</h2>
+<div class="skin-selector">
+  <div style="height: 350px;">
+    <img src="/players/{player.name}/{selectedSkin.file}.gif" alt="{player.name} - {selectedSkin.name}" height="350"/>
+  </div>
+  <div class="skin-buttons">
+    {#each skins as skin}
+      <button
+        class:active={selectedSkin.file === skin.file}
+        onclick={() => selectedSkin = skin}
+        aria-label={skin.name + " skin"}
+        aria-pressed={selectedSkin.file === skin.file}>
+        <img src="/players/{player.name}/{skin.file}.png" alt="" width="40"/>
+      </button>
+    {/each}
+  </div>
+</div>
+<br>
+<br>
 <h2 class="montserrat player-text-subtitle" style="text-align: center">Seasons</h2>
 <div class="season-grid">
   <div class="season-info">
@@ -29,6 +57,7 @@
     Team: The Hustlers</p>
     <ul class="bullet-list">
       <li><strong>[S1]</strong> Formed <strong>The Hustlers</strong> with <PlayerRef name="Mana" lives={3} season="thirdlife" /> and <PlayerRef name="Aero" lives={3} season="thirdlife" /></li>
+      <li><strong>[S4]</strong> Became allies with <PlayerRef name="Aquorn" lives={3} season="thirdlife" /></li>
     </ul>
   </div>
 </div>

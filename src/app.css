@@ -283,6 +283,7 @@ Link {
     margin-bottom: 0;
 }
 
+/* BELOW CAN BE REMOVED ONCE NEW SKIN FUNCTION IS DONE */
 .skin-list {
     display: grid;
     grid-gap: 10px;
@@ -297,6 +298,51 @@ Link {
     margin-top: 0.5rem;
     background-color: var(--secondary);
     box-shadow: 0 0 30px rgba(70, 0, 34, 0.3);
+}
+/* ABOVE CAN BE REMOVED ONCE NEW SKIN FUNCTION IS DONE */
+
+.skin-selector {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	width: 100%;
+    gap: 2rem;
+    padding: 1rem;
+	border-radius: 1rem;
+    max-width: 350px;
+    margin: auto;
+    flex-wrap: wrap;
+    background-color: var(--secondary);
+    box-shadow: 0 0 20px rgba(70, 0, 34, 0.3);
+}
+
+.skin-buttons {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 12px;
+	border-radius: 8px;
+	background-color: #52082e;
+	padding: 0.6em 1.2em;
+}
+
+.skin-buttons button {
+	all: unset;
+	width: 40px;
+	height: 43px;
+	cursor: pointer;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.skin-buttons button:hover {
+	transform: scale(1.08);
+}
+
+.skin-buttons button.active {
+	transform: scale(1.15);
 }
 
 .season-info {

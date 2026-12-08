@@ -5,9 +5,11 @@
     import playerData from '$lib/data/players.json';
     import teamData from '$lib/data/TLteams.json';
     let showTeams = false;
+    let showGimmick = false;
     let showS1 = false;
     let showS2 = false;
     let showS3 = false;
+    let showS4 = false;
 
     const seasonPlayers = playerData.filter(player =>
         player.seasonCheck.includes("CTL")
@@ -26,7 +28,7 @@
     <div class="info" style="text-align:center">
     <h1 class="montserrat" style="text-align:center">INFO</h1>
     <h3 style="text-align:center">
-    Start Date: 18 Oct 2026<br>End Date: N/A<br>Winner: N/A<br>
+    Start Date: 18 Oct 2026<br>End Date: 15 Nov 2026<br>Winner: ???<br>
     <a href="/seasons/thirdlife/lore">Lore Page</a><br>
     </h3>
     </div>
@@ -69,8 +71,20 @@
     {/if}
 
     <br><h1 class="montserrat" style="text-align:center">GIMMICK</h1><br>
-    <p style="text-align:center">This season's gimmick has been revealed, but only to a select few players.<br>
-                                Some videos on Session 3 - including Card's Episode 2 - contain it, so watch those if you want to know.</p>
+    <div style="text-align: center"><button on:click={() => showGimmick = !showGimmick} aria-expanded={showGimmick}> {showGimmick ? "Hide Gimmick" : "Show Gimmick"}</button></div>
+    {#if showGimmick}
+        <br>
+        <div style="text-align: center">
+            <p style="text-align:center">Players on one life are able to use abilities with a 20 minute duration and cooldown:<br>
+                <span class="rage">RAGE - 20% increased attack damage</span><br>
+                <span class="vigor">VIGOR - 5 absorption hearts given three times over the duration</span><br>
+                <span class="sense">SENSE - See the name and location of your closest player</span><br>
+                If a player fails to get a kill using an ability, they are punished until they next get a kill or their cooldown ends.<br>
+                Getting a kill with an ability gives you two points, and getting one without gives you three.<br>
+                Reaching eight points restores a life and resets your ability, cooldown, and points.
+            </p>
+        </div>
+    {/if}
 
     <br><h1 class="montserrat" style="text-align:center">EVENTS</h1>
     <h2 class="montserrat" style="text-align:center">Session 1</h2>
@@ -146,7 +160,7 @@
             A wedding takes place between <PlayerRef name="Prosperity" lives={3} season="thirdlife" /> and <PlayerRef name="Card" lives={3} season="thirdlife" /><br>
             <PlayerRef name="Ben" username="FeebleBrush162" lives={3} season="thirdlife" /> was slain by <PlayerRef name="Misty" username="ChampionofSpades" lives={1} season="thirdlife" /><br>
             <PlayerRef name="Misty" lives={2} season="thirdlife" /> gains a life and becomes yellow<br>
-            <PlayerRef name="Aquorn" lives={3} season="thirdlife" />, <PlayerRef name="Scarlett" lives={2} season="thirdlife" /> and <PlayerRef name="Suga" lives={3} season="thirdlife" /> form the <strong>Unnamed Team</strong><br>
+            <PlayerRef name="Aquorn" lives={3} season="thirdlife" />, <PlayerRef name="Scarlett" lives={2} season="thirdlife" /> and <PlayerRef name="Suga" lives={3} season="thirdlife" /> form the <strong>Cursed Girls</strong><br>
             <PlayerRef name="Spade" username="vc_spade" lives={2} season="thirdlife" /> fell from a high place<br>
             <PlayerRef name="Spade" username="vc_spade" lives={1} season="thirdlife" /> drowned while trying to fight <PlayerRef name="Card" username="CardinalVII" lives={3} season="thirdlife" /><br>
             <strong><PlayerRef name="Spade" lives={0} season="thirdlife" /> is eliminated in 24th place</strong><br>
@@ -165,7 +179,28 @@
         </p>
         </div>
     {/if}
-
+    <h2 class="montserrat" style="text-align:center">Session 4</h2>
+    <div style="text-align: center"><button on:click={() => showS4 = !showS4} aria-expanded={showS4}> {showS4 ? "Hide S4 Summary" : "Show S4 Summary"}</button></div>
+    {#if showS4}
+        <div style="line-height: 1.8">
+        <p style="text-align: center">
+            <PlayerRef name="Sam" username="SamStrange7" lives={3} season="thirdlife" /> suffocated in a wall ~ from his own stasis chamber<br>
+            <PlayerRef name="Yuso" username="SweetyYuso" lives={3} season="thirdlife" /> hit the ground too hard ~ while being chased by <PlayerRef name="Wes" lives={1} season="thirdlife" /> and <PlayerRef name="Pix" lives={1} season="thirdlife" /><br>
+            <PlayerRef name="Wes" lives={-1} season="thirdlife" /> uses <span class="rage">RAGE</span><br>
+            <PlayerRef name="Pix" lives={-1} season="thirdlife" /> uses <span class="rage">RAGE</span><br>
+            <PlayerRef name="Ben" username="FeebleBrush162" lives={2} season="thirdlife" /> was slain by <PlayerRef name="Wes" username="Akamane55" lives={-1} season="thirdlife" />
+            <PlayerRef name="Wes" lives={2} season="thirdlife" /> gains a life and becomes yellow<br>
+            <PlayerRef name="Wes" username="Akamane55" lives={2} season="thirdlife" /> was obliterated by a sonically charged shriek<br>
+            <PlayerRef name="Wes" lives={-1} season="thirdlife" /> uses <span class="rage">RAGE</span>, but doesn't get a kill<br>
+            <PlayerRef name="Pooch" username="PoochtheDog101" /> was slain by <PlayerRef name="Pix" username="pixlsage" lives={-1} season="thirdlife" /> using [Crimson Blade]<br>
+            <PlayerRef name="Ben" lives={1} season="thirdlife" /> gives the enchanting table to <PlayerRef name="John" lives={2} season="thirdlife" /><br>
+            <PlayerRef name="Wes" lives={-1} season="thirdlife" /> uses <span class="vigor">VIGOR</span>, but doesn't get a kill<br>
+            <PlayerRef name="Pix" lives={-1} season="thirdlife" /> uses <span class="rage">RAGE</span><br>
+            <PlayerRef name="Rei" username="Sherbiscute" lives={3} season="thirdlife" /> was slain by <PlayerRef name="Pix" username="pixlsage" lives={-1} season="thirdlife" /> using [Crimson Blade]<br>
+            <PlayerRef name="Pix" lives={-1} season="thirdlife" /> uses <span class="vigor">VIGOR</span>, but doesn't get a kill<br>
+        </p>
+        </div>
+    {/if}
 
     <br>
 </div>

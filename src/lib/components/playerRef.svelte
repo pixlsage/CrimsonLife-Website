@@ -3,20 +3,26 @@
     export var username = "";
     export var lives = 3;
     export var season = "";
+    export var colour = "";
     let imageAttempt = 0;
 
     let internalName = name.toLowerCase();
 
     function getPlayerColour(lives) {
         if (lives >= 4) {
+            colour = "dgreen"
             return "darkGreenLife"
         } else if (lives === 3) {
+            colour = "green"
             return "greenLife"
         } else if (lives === 2) {
+            colour = "yellow"
             return "yellowLife"
-        } else if (lives === 1) {
+        } else if (lives == 1) {
+            colour = "red"
             return "redLife"
         } else if (lives === -1) {
+            colour = "red"
             return "crimson"
         } else {
             return "noLives"
@@ -29,8 +35,12 @@
         imageAttempt += 1;
 
         if (imageAttempt === 1) {
-            img.src = `/players/${internalName}.png`;
+            img.src = `/players/${internalName}/${internalName}-${season}.png`;
         } else if (imageAttempt === 2) {
+            img.src = `/players/${internalName}/${internalName}-${colour}.png`;
+        } else if (imageAttempt === 3) {
+            img.src = `/players/${internalName}/${internalName}.png`;
+        } else {
             img.src = `/players/placeholder.png`;
         }
     }
@@ -39,7 +49,7 @@
 <a href={`/players/${internalName}`}>
     <span class="player-ref">
         <img
-            src={`/players/${season}/${internalName}.png`}
+            src={`/players/${internalName}/${internalName}-${season}-${colour}.png`}
             on:error={handleImageError}
             alt={name}
             class="player-icon"
