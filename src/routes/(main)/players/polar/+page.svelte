@@ -53,16 +53,6 @@
 </div>
 <br>
 <br>
-<h2 class="montserrat player-text-subtitle" style="text-align: center">Other Skins</h2>
-<div class="skin-list">
-  <figure class="skin">
-    <a href="https://namemc.com/skin/c94e734e63e43309">
-    <img src="/players/thirdlife/polar.png" alt="third life skin"></a>
-    <figcaption style="margin-top: 0.5rem">Third Life</figcaption>
-  </figure>
-</div>
-<br>
-<br>
 <h2 class="montserrat player-text-subtitle" style="text-align: center">Seasons</h2>
 <div class="season-grid">
   <div class="season-info">

@@ -283,24 +283,6 @@ Link {
     margin-bottom: 0;
 }
 
-/* BELOW CAN BE REMOVED ONCE NEW SKIN FUNCTION IS DONE */
-.skin-list {
-    display: grid;
-    grid-gap: 10px;
-    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-    gap: 1rem;
-    padding: 1rem;
-	border-radius: 1rem;
-    margin: 0 auto;
-    max-width: 900px;
-	width: fit-content;
-    text-align: center;
-    margin-top: 0.5rem;
-    background-color: var(--secondary);
-    box-shadow: 0 0 30px rgba(70, 0, 34, 0.3);
-}
-/* ABOVE CAN BE REMOVED ONCE NEW SKIN FUNCTION IS DONE */
-
 .skin-selector {
 	display: flex;
 	flex-direction: column;
@@ -415,10 +397,5 @@ Link {
     .season-info {
         padding: 1rem;
         margin: 1rem;
-    }
-
-    .skin-list {
-        width: calc(100% - 2rem);
-        max-width: none;
     }
 }
